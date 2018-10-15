@@ -7,7 +7,7 @@ The user is presented with the interface as shown in Figure 1, where they can se
 <p align="center">
 <b>Figure 1: User Interface</b>
 
-<img width="700" src="https://github.com/dave-foster/multi-channel-compressor/blob/master/Images/Figure1.png">
+<img width="500" src="https://github.com/dave-foster/multi-channel-compressor/blob/master/Images/Figure1.png">
 </p>
 
 Once the user interface elements were connected to appropriate instance variables, the dynamic separation of the bands was performed using IIR filters. The Juce IIRFilter class was used to provide the filter, and the in-built functions of the IIRCoefficients class used to set the filter coefficients based on the currently set cutoff frequencies. Inspection of the code for these functions shows that the same formulae and implementation is used as in the Reiss/McPherson text. The updateFilter() function is run whenever one of the sliders is moved (as well as in the prepareToPlay() function), which allows the user to change the band sizes dynamically while the audio is playing. Two separate filters for the left and right channels to avoid audio artefacts associated with the incorrect previous values being passed between iterations of the filter.
