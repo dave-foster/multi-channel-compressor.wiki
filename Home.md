@@ -6,7 +6,9 @@ The user is presented with the interface as shown in Figure 1, where they can se
 
 <p align="center">
 <b>Figure 1: User Interface</b>
+</p>
 
+<p align="center">
 <img width="500" src="https://github.com/dave-foster/multi-channel-compressor/blob/master/Images/Figure1.png">
 </p>
 
@@ -20,7 +22,9 @@ Figure 2 shows the results of passing sine tones at 100, 500 and 2000Hz generate
 
 <p align="center">
 <b>Figure 2: The effect applied to sine waves</b>
+</p>
 
+<p align="center">
 <img width="1000" src="https://github.com/dave-foster/multi-channel-compressor/blob/master/Images/Figure2.png">
 </p>
 
@@ -29,7 +33,9 @@ signal strength in the frequency bands shows that the plugin is operating as des
 
 <p align="center">
 <b>Figure 3: The spectrogram of the effect applied to a musical extract</b>
+</p>
 
+<p align="center">
 <img width="1000" src="https://github.com/dave-foster/multi-channel-compressor/blob/master/Images/Figure3.png">
 </p>
 
